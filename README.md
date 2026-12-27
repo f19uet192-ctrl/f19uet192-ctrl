@@ -1,67 +1,87 @@
 # Muhammad Zain
 
-### Cyber Security Student and Enthusiast · UET Lahore
+### Cyber Security Student, UET Lahore · Organiser of Learning Resources
 
-I am a 4th-semester Cyber Security student at the University of Engineering and Technology, Lahore. I am interested in how systems get attacked, how those attacks are detected, and how better design prevents them. This profile is where I document my labs, coursework and projects as I move through the degree.
+I am a 4th-semester Cyber Security student at the University of Engineering and Technology, Lahore. I also run **Learning Resources**, a student group working through a free 16-week introduction to cyber security. Teaching a topic every week means I have to understand it well enough to explain it simply.
 
 | | |
 |---|---|
 | **Education** | Cyber Security, UET Lahore (4th semester) |
+| **Community** | Organiser, Learning Resources cyber security group |
 | **Skills** | Penetration testing, ethical (white-hat) hacking |
 | **Focus** | Web security, network security, defensive monitoring |
 | **Also exploring** | Where machine learning meets security |
-| **Based in** | Lahore, Pakistan |
 
 ---
 
-## Focus areas
+## Learning Resources: a 16-week cyber security course
 
-| Area | What I am studying | Reference I follow |
+The course is for students starting from zero. Every week follows the same rhythm:
+
+| Day | What members get |
+|---|---|
+| **Monday** | Two pages of notes on one topic, in plain English |
+| **Wednesday** | A short practical task, done safely on their own accounts and devices |
+| **Friday** | A quiz based on that week's notes and task |
+| **Sunday** | Results, explained answers, and the week's cyber security news |
+
+**Progress**
+
+- [x] **Week 1:** Introduction to cyber security and the CIA Triad
+- [x] **Week 2:** Common cyber attacks and how to recognise them
+- [ ] **Week 3:** Networking basics: IP, ports, DNS and HTTP (starts 28 December 2026)
+
+<details>
+<summary><b>Weeks 4 to 16: the full plan</b></summary>
+<br>
+
+| Week | Topic |
+|---|---|
+| 4 | Linux |
+| 5 | Building a home lab |
+| 6 | Wireshark and traffic analysis |
+| 7 | Nmap |
+| 8 | Python for security |
+| 9 | CVEs, reconnaissance and OSINT |
+| 10 | OWASP Top 10 |
+| 11 | Burp Suite and access control |
+| 12 | Cryptography |
+| 13 | SOC work and malware analysis |
+| 14 | Active Directory |
+| 15 | Cloud and AI security |
+| 16 | Bug bounty reporting, careers and final test |
+
+</details>
+
+## What I am studying
+
+| Area | Topics | Reference I follow |
 |---|---|---|
-| **Penetration testing** | Scoping, reconnaissance, testing, and reporting findings clearly | [PortSwigger Web Security Academy](https://portswigger.net/web-security) |
-| **Web application security** | Injection, broken access control, authentication flaws, and how to fix them | [OWASP Top 10](https://owasp.org/www-project-top-ten/) |
-| **Network security** | Protocols, traffic analysis, firewalls and segmentation | [NIST Cybersecurity Framework](https://www.nist.gov/cyberframework) |
-| **Threat detection** | Attacker techniques, log analysis and incident response basics | [MITRE ATT&CK](https://attack.mitre.org/) |
-| **Linux and scripting** | Command line, permissions, and automating small security tasks | [OverTheWire: Bandit](https://overthewire.org/wargames/bandit/) |
+| **Penetration testing** | Scoping, reconnaissance, testing, clear reporting | [PortSwigger Web Security Academy](https://portswigger.net/web-security) |
+| **Web security** | Injection, broken access control, authentication flaws | [OWASP Top 10](https://owasp.org/www-project-top-ten/) |
+| **Network security** | Protocols, traffic analysis, firewalls, segmentation | [NIST Cybersecurity Framework](https://www.nist.gov/cyberframework) |
+| **Threat detection** | Attacker techniques, log analysis, incident response basics | [MITRE ATT&CK](https://attack.mitre.org/) |
+| **Linux and scripting** | Command line, permissions, small automation | [OverTheWire: Bandit](https://overthewire.org/wargames/bandit/) |
 
-## Learning roadmap
-
-```mermaid
-flowchart LR
-    A[Foundations<br/>Linux, networking, Python] --> B[Web security<br/>OWASP Top 10 labs]
-    B --> C[Detection<br/>logs, traffic, ATT&CK]
-    C --> D[Applied project<br/>ML for intrusion detection]
-```
-
-## Planned labs
-
-Each lab will get its own repository with the goal, setup, steps, findings and the fix.
+## Next on this profile
 
 - [ ] **Log analyzer:** flag repeated failed logins in server logs with Python
-- [ ] **Web security write-ups:** one vulnerability per write-up, with cause, impact and prevention
+- [ ] **Web security write-ups:** one vulnerability each, with cause, impact and fix
 - [ ] **Packet analysis notes:** normal traffic compared with suspicious traffic
 - [ ] **Hardening checklist:** securing a fresh Linux server step by step
 
-## Featured project
+## A project I follow
 
-### [PakCar Price Predictor](https://github.com/f19uet192-ctrl/pakcar-price-predictor)
+**[PakCar Price Predictor](https://github.com/f19uet192-ctrl/pakcar-price-predictor)** estimates used-car prices in Pakistan from 7,835 listings, using XGBoost. [Try the live app](https://pakcar-price-predictor.streamlit.app).
 
-An end-to-end machine learning project that estimates used-car prices in Pakistan.
-
-- **Data:** 7,835 listings collected with a Playwright scraper
-- **Model:** XGBoost regression, R² 0.974 on held-out cars
-- **Explainability:** SHAP shows which inputs raised or lowered each price
-- **App:** [live on Streamlit](https://pakcar-price-predictor.streamlit.app)
-
-*Built by [Hassam Javed](https://github.com/hassamjaved83-cell). This is my fork of the project.*
+*Built by [Hassam Javed](https://github.com/hassamjaved83-cell). This is my fork, kept here to study how machine learning projects are built.*
 
 ## How I work
 
-- **Ethics first:** I only test systems I own or have written permission to test.
-- **Document everything:** a finding is useful only if someone else can reproduce it.
-- **Explain the fix:** every vulnerability write-up ends with how to prevent it.
+- **Permission first:** I only test systems I own or have written permission to test.
+- **Explain the fix:** finding a weakness is half the job. Showing how to close it is the other half.
 - **Give credit:** work by others is always named and linked.
 
 ---
 
-*Feedback on my work is welcome. Please open an issue on any repository.*
+*Feedback is welcome. Please open an issue on any repository.*
