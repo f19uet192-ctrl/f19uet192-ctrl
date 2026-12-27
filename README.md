@@ -25,10 +25,12 @@ The course is for students starting from zero. Every week follows the same rhyth
 | **Friday** | A quiz based on that week's notes and task |
 | **Sunday** | Results, explained answers, and the week's cyber security news |
 
+The notes and tasks are public: **[open the course](https://github.com/f19uet192-ctrl/cyber-security-course)**.
+
 **Progress**
 
-- [x] **Week 1:** Introduction to cyber security and the CIA Triad
-- [x] **Week 2:** Common cyber attacks and how to recognise them
+- [x] **Week 1:** [Introduction to cyber security and the CIA Triad](https://github.com/f19uet192-ctrl/cyber-security-course/tree/main/week-01-introduction)
+- [x] **Week 2:** [Common cyber attacks and how to recognise them](https://github.com/f19uet192-ctrl/cyber-security-course/tree/main/week-02-common-attacks)
 - [ ] **Week 3:** Networking basics: IP, ports, DNS and HTTP (starts 28 December 2026)
 
 <details>
