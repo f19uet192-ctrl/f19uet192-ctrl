@@ -25,13 +25,13 @@ The course is for students starting from zero. Every week follows the same rhyth
 | **Friday** | A quiz based on that week's notes and task |
 | **Sunday** | Results, explained answers, and the week's cyber security news |
 
-The notes and tasks are public: **[open the course](https://github.com/f19uet192-ctrl/cyber-security-course)**.
+The notes and tasks are public: **[open the course](https://github.com/f19uet192-ctrl/cyber-security-course)**. I also collect [cyber security news for beginners](https://github.com/f19uet192-ctrl/cyber-security-course/blob/main/news/README.md), with one lesson from each story.
 
 **Progress**
 
 - [x] **Week 1:** [Introduction to cyber security and the CIA Triad](https://github.com/f19uet192-ctrl/cyber-security-course/tree/main/week-01-introduction)
 - [x] **Week 2:** [Common cyber attacks and how to recognise them](https://github.com/f19uet192-ctrl/cyber-security-course/tree/main/week-02-common-attacks)
-- [ ] **Week 3:** Networking basics: IP, ports, DNS and HTTP (starts 28 December 2026)
+- [ ] **Week 3, in progress:** [Networking basics: IP, ports, DNS and HTTP](https://github.com/f19uet192-ctrl/cyber-security-course/tree/main/week-03-networking)
 
 <details>
 <summary><b>Weeks 4 to 16: the full plan</b></summary>
@@ -71,6 +71,14 @@ The notes and tasks are public: **[open the course](https://github.com/f19uet192
 - [ ] **Web security write-ups:** one vulnerability each, with cause, impact and fix
 - [ ] **Packet analysis notes:** normal traffic compared with suspicious traffic
 - [ ] **Hardening checklist:** securing a fresh Linux server step by step
+
+## University lab work
+
+**[Artificial Intelligence Lab](https://github.com/f19uet192-ctrl/AI-Lab-Muhammad_CYS_97)** (CYS-241L): Labs 04 to 11 and the mid project, in Python.
+
+- **Search:** BFS and DFS on a 30-device network to follow how malware spreads, then Dijkstra and A*
+- **Machine learning:** a Naive Bayes spam filter, linear regression and three classifiers compared on the same data
+- **Mid project:** a Tic-Tac-Toe player that uses Minimax with Alpha-Beta pruning
 
 ## A project I follow
 
